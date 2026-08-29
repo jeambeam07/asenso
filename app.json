@@ -1,7 +1,7 @@
 {
     "expo": {
         "name": "AsensoSanjose",
-        "slug": "AsensoSanjose",
+        "slug": "asenso",
         "version": "1.0.0",
         "orientation": "portrait",
         "icon": "./assets/images/asenso-logo.png",
@@ -18,11 +18,11 @@
                 "monochromeImage": "./assets/images/android-icon-monochrome.png"
             },
             "predictiveBackGestureEnabled": false,
-            "package": "com.anonymous.AsensoSanjose"
+            "package": "com.anonymous.Asenso"
         },
         "web": {
             "output": "static",
-            "favicon": "./assets/images/favicon.png"
+            "favicon": "./assets/images/asenso-logo.png"
         },
         "plugins": [
             "expo-router",
