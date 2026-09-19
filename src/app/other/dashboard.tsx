@@ -111,14 +111,24 @@ export default function Dashboard() {
         icon: IoniconName;
         active: boolean;
     }[] = [
-        { key: "dashboard", label: "Dashboard", icon: "home", active: true },
+        { 
+            key: "dashboard",
+            label: "Dashboard",
+            icon: "home",
+            active: true 
+            },
         {
             key: "events",
             label: "Events",
             icon: "ticket-outline",
             active: false,
         },
-        { key: "scan", label: "Scan", icon: "qr-code-outline", active: false },
+        {
+            key: "scan", 
+            label: "Scan", 
+            icon: "qr-code-outline", 
+            active: false 
+        },
         {
             key: "records",
             label: "Records",

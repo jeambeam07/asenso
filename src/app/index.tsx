@@ -1,5 +1,5 @@
-import Welcome from "./other/welcome";
+import Welcome from "./other/login";
 
 export default function Index() {
-    return <Welcome />;
+  return <Welcome />;
 }
